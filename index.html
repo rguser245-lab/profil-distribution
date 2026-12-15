@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAKARYA — Distribusi Pangan &amp; Kemitraan Bisnis</title>
+  <link rel="icon" type="image/png" href="logo/judul.jpeg">
+
+  <!-- Tailwind CDN + konfigurasi (urutan harus: CDN dulu, config sesudahnya) -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="tailwind-config.js"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+
+  <!-- CSS kustom -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-secondary selection:text-on-secondary">
+
+  <div class="min-h-[1024px] flex flex-col">
+
+    <!-- A. Navigation Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl h-24 sm:h-28 flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="inline-flex items-center py-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm shrink-0">
+          <img src="logo/logo_samping.png" alt="SAKARYA — Satu Tujuan. Satu Karya." class="h-16 sm:h-[72px] xl:h-24 w-auto object-contain">
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change">Home</a>
+          <a href="#about" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">About Us</a>
+          <a href="#partners" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">Our Partners</a>
+          <a href="#distribution" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">Distribution</a>
+          <a href="#process" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">Partnership Process</a>
+          <a href="#contact" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="#inquiry-form" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 active:scale-95">Jadi Mitra Kami</a>
+          <button id="mobile-menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant bg-surface-container text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" hidden class="lg:hidden border-t border-outline-variant bg-surface px-page-margin py-gutter-lg">
+        <nav aria-label="Navigasi seluler" class="flex flex-col gap-gutter-md">
+          <a href="#home" class="mobile-nav-link font-label text-label-lg text-on-surface py-1">Home</a>
+          <a href="#about" class="mobile-nav-link font-label text-label-lg text-on-surface-variant py-1">About Us</a>
+          <a href="#partners" class="mobile-nav-link font-label text-label-lg text-on-surface-variant py-1">Our Partners</a>
+          <a href="#distribution" class="mobile-nav-link font-label text-label-lg text-on-surface-variant py-1">Distribution</a>
+          <a href="#process" class="mobile-nav-link font-label text-label-lg text-on-surface-variant py-1">Partnership Process</a>
+          <a href="#contact" class="mobile-nav-link font-label text-label-lg text-on-surface-variant py-1">Contact</a>
+          <a href="#inquiry-form" class="mobile-nav-link mt-gutter-sm inline-flex items-center justify-center px-gutter-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg">Jadi Mitra Kami</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- B. Hero -->
+      <section id="home" class="py-section lg:py-section-lg border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-center">
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <div class="pb-gutter-xs">
+              <img src="logo/logo_samping.png" alt="Logo resmi SAKARYA — Satu Tujuan. Satu Karya." class="h-24 sm:h-32 w-auto object-contain">
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">Produk Lokal Punya Potensi. Kami Bantu Menjangkau Lebih Luas.</h1>
+
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">SAKARYA hadir untuk menghubungkan produsen makanan dengan peluang pasar yang lebih luas melalui kemitraan dan jaringan distribusi.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#inquiry-form" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span>Ajukan Kemitraan</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="#about" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full border border-primary text-primary bg-transparent font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">Kenali SAKARYA</a>
+            </div>
+
+            <div class="w-full pt-gutter-lg mt-gutter-sm border-t border-outline-variant grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm"><span class="w-2.5 h-2.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span><span class="font-label text-label-lg text-on-surface">Fokus Distribusi B2B</span></div>
+              <div class="flex items-center gap-gutter-sm"><span class="w-2.5 h-2.5 rounded-full bg-accent-red shrink-0" aria-hidden="true"></span><span class="font-label text-label-lg text-on-surface">Terbuka untuk Produsen</span></div>
+              <div class="flex items-center gap-gutter-sm"><span class="w-2.5 h-2.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span class="font-label text-label-lg text-on-surface">Satu Tujuan. Satu Karya.</span></div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="relative">
+              <div class="hidden sm:block absolute -bottom-4 -right-4 w-full h-full rounded-lg bg-secondary border border-on-surface/10" aria-hidden="true"></div>
+              <figure class="relative bg-surface-container rounded-lg border border-outline-variant overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9iEo4sfoVHHmUHEaJwVBo0htcR_upqrZOhYwYYTItcDDKM6N7Cc5z6tppF1nrs8qIF__CS1Wv8gRcMjJ1MinlypC2iMEIyzm_frR8CyIiaxX-bcpnOI0FasO_YdJDrwTSZ8KlxmpiE8pNfPBQ35Nf9xyX_3pdvvLCYRc0ogiMzJy1qqhsBkrgC8Usnj_qPOgV6M09YuPTKiJQodHDh4RenjBEbm__0LuFmdgHXRca9CpW_1zE2OODTAYh5pLnlFj7MA" alt="Produsen makanan lokal dan mitra distribusi SAKARYA meninjau produk pangan kemasan siap edar" class="w-full aspect-[4/3] object-cover">
+                <figcaption class="px-gutter-lg py-gutter-md bg-surface-container border-t border-outline-variant flex items-center justify-between gap-gutter-md">
+                  <span class="font-label text-label-lg text-on-surface">Kolaborasi Produsen &amp; Distribusi</span>
+                  <span class="font-label text-label-sm px-3 py-1 rounded-full bg-accent-red text-on-accent-red shrink-0">Kemitraan Terbuka</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. About -->
+      <section id="about" class="py-section lg:py-section-lg bg-surface">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-center">
+          <div class="lg:col-span-5 order-2 lg:order-1">
+            <div class="bg-surface-container rounded-lg border border-outline-variant p-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvLGnAzvcu4y-d12v3EKeOYAjAhjqJS966U6Zg9IUS-2f_B_j2aFLWtyLnogN6Qe4z1Odz6F0_hEAjMQLj6e5JLE5V5DdFM5lN1Mp791j3avbBun4hHQ7FwMEZTo25MVIkyyZGn8dsrh_vssOrzWmthl5dm-hRiHT1TTxRVx3_O9iFQ-UfJwq1Uq2pb0xG5R8dnhlg5CwHDAdYvok2fGnOgDAu2ND-DBerVmEA00uvafsW_o5EEMwmmbCKDiWMSL4R2Q" alt="Beragam produk makanan dan minuman kemasan Nusantara siap didistribusikan bersama mitra" class="w-full aspect-[4/3] object-cover rounded-md">
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 order-1 lg:order-2 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-primary">Tentang SAKARYA</span>
+              <h2 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance">Berangkat dari Satu Tujuan, Tumbuh Bersama Mitra.</h2>
+            </div>
+
+            <p class="font-body text-body-lg text-on-surface text-pretty">SAKARYA merupakan usaha distribusi kuliner yang dibangun atas semangat kebersamaan. Kami ingin menjadi penghubung antara produsen makanan dan pasar, sekaligus membuka peluang pertumbuhan bagi setiap mitra yang bekerja sama.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">Banyak produsen makanan lokal memiliki produk yang kuat secara rasa dan kualitas, namun membutuhkan mitra untuk memperluas akses pasar. SAKARYA didirikan untuk menjembatani celah tersebut secara transparan dan saling menguntungkan.</p>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">Sebagai perusahaan distribusi yang terus bertumbuh, kami berkomitmen membangun hubungan kerja sama jangka panjang—berjalan berdampingan dengan produsen agar produk lokal dapat menjangkau lebih banyak titik penjualan.</p>
+            </div>
+
+            <div class="p-gutter-lg rounded-md bg-surface-container border border-outline-variant flex flex-col sm:flex-row items-start sm:items-center gap-gutter-lg">
+              <div class="w-16 h-16 rounded-md bg-surface border border-outline-variant flex items-center justify-center p-2.5 shrink-0">
+                <img src="logo/green_version.png" alt="Simbol resmi SAKARYA: dua tangan menopang tunas tanaman" class="w-full h-full object-contain">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-earth-brown">Makna Lambang SAKARYA</span>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">Dua tangan melambangkan kemitraan dan saling dukung, sementara tunas tanaman menggambarkan perkembangan usaha—bersama-sama mewakili pertumbuhan yang lahir dari kolaborasi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. Nilai Kemitraan -->
+      <section class="py-section lg:py-section-lg bg-primary text-on-primary">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-secondary">Nilai Kemitraan Kami</span>
+              <h2 class="font-display text-display-md-mobile lg:text-display-md text-on-primary text-balance">Kerja Sama yang Dibangun atas Dasar Kepercayaan.</h2>
+            </div>
+            <div class="lg:col-span-5">
+              <p class="font-body text-body-lg text-on-primary-container text-pretty">Prinsip sederhana yang menjadi pegangan SAKARYA dalam setiap komunikasi dan kesepakatan dengan mitra produsen.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <article class="p-gutter-xl rounded-lg bg-primary-container border border-on-primary/15 flex items-start gap-gutter-lg h-full">
+              <div class="w-14 h-14 rounded-md bg-primary border border-on-primary/15 flex items-center justify-center shrink-0">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M8 22L14 16L18 20L24 12" stroke="#F4C95D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M19 12H24V17" stroke="#DC6B4D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-primary">Mutual Growth</h3>
+                <p class="font-body text-body-md text-on-primary-container text-pretty">Kami percaya keberhasilan distributor dan produsen saling berkaitan.</p>
+              </div>
+            </article>
+            <article class="p-gutter-xl rounded-lg bg-primary-container border border-on-primary/15 flex items-start gap-gutter-lg h-full">
+              <div class="w-14 h-14 rounded-md bg-primary border border-on-primary/15 flex items-center justify-center shrink-0">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 5L25 9V16C25 21.5 21.1 25.7 16 27C10.9 25.7 7 21.5 7 16V9L16 5Z" stroke="#F4C95D" stroke-width="2.5" stroke-linejoin="round"></path><path d="M12.5 16L15 18.5L20 13.5" stroke="#F7F1E5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-primary">Trust &amp; Responsibility</h3>
+                <p class="font-body text-body-md text-on-primary-container text-pretty">Menjaga komunikasi, kesepakatan, dan tanggung jawab kepada mitra.</p>
+              </div>
+            </article>
+            <article class="p-gutter-xl rounded-lg bg-primary-container border border-on-primary/15 flex items-start gap-gutter-lg h-full">
+              <div class="w-14 h-14 rounded-md bg-primary border border-on-primary/15 flex items-center justify-center shrink-0">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="9" stroke="#F4C95D" stroke-width="2.5"></circle><path d="M16 7V25M7 16H25" stroke="#DC6B4D" stroke-width="2.2" stroke-linecap="round"></path></svg>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-primary">Market Opportunities</h3>
+                <p class="font-body text-body-md text-on-primary-container text-pretty">Membantu membuka peluang pemasaran produk mitra.</p>
+              </div>
+            </article>
+            <article class="p-gutter-xl rounded-lg bg-primary-container border border-on-primary/15 flex items-start gap-gutter-lg h-full">
+              <div class="w-14 h-14 rounded-md bg-primary border border-on-primary/15 flex items-center justify-center shrink-0">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="12" cy="16" r="6" stroke="#F4C95D" stroke-width="2.5"></circle><circle cx="20" cy="16" r="6" stroke="#F7F1E5" stroke-width="2.5"></circle></svg>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-primary">Long-Term Partnership</h3>
+                <p class="font-body text-body-md text-on-primary-container text-pretty">Membangun hubungan bisnis yang berkelanjutan.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. Distribution -->
+      <section id="distribution" class="py-section lg:py-section-lg bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md lg:sticky lg:top-28">
+            <span class="font-label text-label-sm uppercase text-primary">Fokus Layanan &amp; Kemitraan</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance">Produk Anda, Peluang yang Bisa Kita Kembangkan Bersama.</h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty">Berikut adalah layanan dan tujuan kemitraan yang kami tawarkan kepada produsen makanan untuk berkembang bersama SAKARYA.</p>
+            <div class="pt-gutter-xs">
+              <a href="#inquiry-form" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-secondary text-on-secondary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-soft-yellow/90">
+                <span>Diskusikan Produk Anda</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <article class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded-full bg-secondary text-on-secondary font-label text-label-lg flex items-center justify-center shrink-0 tabular-nums">1</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface">Distribution Collaboration</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">Merancang skema penyaluran produk yang realistis dan sesuai dengan kapasitas produksi serta kesiapan mitra.</p>
+              </div>
+            </article>
+            <article class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded-full bg-secondary text-on-secondary font-label text-label-lg flex items-center justify-center shrink-0 tabular-nums">2</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface">Product Market Development</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">Membantu memetakan peluang pasar yang tepat bagi produk mitra—mulai dari ritel lokal, toko oleh-oleh, hingga kebutuhan B2B.</p>
+              </div>
+            </article>
+            <article class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded-full bg-secondary text-on-secondary font-label text-label-lg flex items-center justify-center shrink-0 tabular-nums">3</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface">Business Networking</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">Membuka ruang pertemuan antara produsen makanan dengan jaringan pemilik usaha, kafe, dan mitra dagang potensial.</p>
+              </div>
+            </article>
+            <article class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded-full bg-secondary text-on-secondary font-label text-label-lg flex items-center justify-center shrink-0 tabular-nums">4</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface">Marketing Collaboration</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">Berkolaborasi dalam pengenalan produk, materi katalog, dan presentasi penawaran kepada calon pembeli.</p>
+              </div>
+            </article>
+            <article class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded-full bg-secondary text-on-secondary font-label text-label-lg flex items-center justify-center shrink-0 tabular-nums">5</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface">Long-Term Business Relationships</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">Membangun komunikasi dua arah yang rutin agar pertumbuhan bisnis produsen dan distributor berjalan seiring.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- F. Partners / Kategori Produk -->
+      <section id="partners" class="py-section lg:py-section-lg bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span class="font-label text-label-sm uppercase text-primary">Kategori Produk Kemitraan</span>
+              <h2 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance">Beragam Produk, Satu Semangat Kemitraan.</h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty">Ruang kemitraan SAKARYA terbuka untuk berbagai kategori produk pangan lokal dari produsen dan merek kuliner independen.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="bg-surface-container rounded-lg border border-outline-variant overflow-hidden flex flex-col h-full">
+              <div class="aspect-[4/3] w-full bg-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtpjcD_QOpjmBYpLJAG4iMpRsAOiTryT-51rF1DXkER6LqPq18idhsT1uw6iLNijM9i2fQzadoCby88EWYSvtk2L1GqczqJG2KbSoErCMYHjWPEV5m_17eSIF95rWQp6seu8q1hDh_bFV9PBfPbhZFZGN1X_N21aFsGWqykT9S0N9AUgOVN-qrYRrysEfRM-ytrIlR8RdBXmOH0QQAVRG0j3rtv9Hys6RmYI0IOYo3adpVegxgStRXvKA2Zq72Ng" alt="Ilustrasi kategori camilan tradisional Indonesia" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <span class="font-label text-label-sm self-start px-3 py-1 rounded-full bg-secondary text-on-secondary">Kategori Terbuka</span>
+                <h3 class="font-title text-title-lg text-on-surface">Traditional Indonesian Snacks</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">Kudapan khas daerah seperti keripik, olahan singkong, kacang berbumbu, dan jajanan tradisional kemasan tahan simpan.</p>
+              </div>
+            </article>
+            <article class="bg-surface-container rounded-lg border border-outline-variant overflow-hidden flex flex-col h-full">
+              <div class="aspect-[4/3] w-full bg-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD5p7HwugSHgCBdnU-3AY4ecWcea4dLDVeOCfCW5B1X4rN2LxRFVvJ0tjryL_-izG8IFSIJcKSMBcV29cZQZoP5chFf_mnV-5_ZK_LT8a9JEN1eVRtffk6wq6-dCE3N2jU5qD1NEDgjWteRMNKlOEwvs4cZkFWKH6b7np9cj2EAkltRjdme4Nty0hSzbmPazWNtmRiBC0tfSGGLPr2GkPT61L4aic0uM4w0v57WRsxAm5dOPuwZYZoQmfnR" alt="Ilustrasi kategori camilan dan pangan kemasan siap edar" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <span class="font-label text-label-sm self-start px-3 py-1 rounded-full bg-accent-red text-on-accent-red">Kategori Terbuka</span>
+                <h3 class="font-title text-title-lg text-on-surface">Packaged Snacks</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">Makanan ringan kemasan modern, sambal siap saji, serta produk kering yang siap masuk ke rak ritel maupun toko mitra.</p>
+              </div>
+            </article>
+            <article class="bg-surface-container rounded-lg border border-outline-variant overflow-hidden flex flex-col h-full">
+              <div class="aspect-[4/3] w-full bg-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAK4mQ_iJ9Ln6Pj3UmBFy23UtdYPJ2yhJaIHcDmTvv_0oMZG9we2dVBnLCL2-W7H9Nc1f6mLe1yW00IUjwewUo5YZ-i53eitt7vIpcieFUPpw3mqq1OpETwVf5KJvGO_F0I2bxTeRe7F44OE61HFWt6GfsK_4qOWbeDFBR_5mJAsnBCB_cTKIdm0j98Y5uEjg2_UFhp0XyBPHK_1Cd3Rc98s9Awm7kzovn1XxSkp4cjFw4JDWvtM6xGxWltiSrusMU" alt="Ilustrasi kategori minuman kemasan siap minum" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <span class="font-label text-label-sm self-start px-3 py-1 rounded-full bg-secondary text-on-secondary">Kategori Terbuka</span>
+                <h3 class="font-title text-title-lg text-on-surface">Packaged Beverages</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">Minuman botolan, teh rempah, kopi siap minum, hingga minuman herbal kemasan dari merek lokal independen.</p>
+              </div>
+            </article>
+            <article class="bg-surface-container rounded-lg border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-md bg-surface border border-outline-variant flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">ac_unit</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface">Frozen Food</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">Produk makanan beku siap masak atau siap saji dengan kemasan rapi untuk segmen rumah tangga dan usaha kuliner.</p>
+              </div>
+              <span class="font-label text-label-sm text-earth-brown">Slot Mitra Tersedia</span>
+            </article>
+            <article class="bg-surface-container rounded-lg border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-md bg-surface border border-outline-variant flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">bakery_dining</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface">Bakery Products</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">Kue kering, roti kemasan, dan produk panggang dari dapur bakeri lokal yang ingin memperluas titik titip jual.</p>
+              </div>
+              <span class="font-label text-label-sm text-earth-brown">Slot Mitra Tersedia</span>
+            </article>
+            <article class="bg-surface-container rounded-lg border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-md bg-surface border border-outline-variant flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">inventory_2</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface">Other Food Products</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">Bumbu masak, bahan pelengkap dapur, atau inovasi produk pangan lainnya yang siap didiskusikan skema distribusinya.</p>
+              </div>
+              <span class="font-label text-label-sm text-earth-brown">Slot Mitra Tersedia</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- G. Alur Kerja Sama -->
+      <section id="process" class="py-section lg:py-section-lg bg-surface">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-sm uppercase text-primary">Alur Kerja Sama</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance">Memulai Kemitraan Tidak Harus Rumit.</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <article class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant flex flex-col gap-gutter-md h-full">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm px-3 py-1 rounded-full bg-primary/10 text-primary tabular-nums">Langkah 01</span>
+                <span class="material-symbols-outlined text-title-lg text-earth-brown" aria-hidden="true">send</span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface">Submit Partnership Inquiry</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">Produsen menghubungi SAKARYA dan memperkenalkan produknya.</p>
+            </article>
+            <article class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant flex flex-col gap-gutter-md h-full">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm px-3 py-1 rounded-full bg-primary/10 text-primary tabular-nums">Langkah 02</span>
+                <span class="material-symbols-outlined text-title-lg text-earth-brown" aria-hidden="true">fact_check</span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface">Product Review</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">Tim SAKARYA mempelajari produk, kualitas, harga, dan potensi pasarnya.</p>
+            </article>
+            <article class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant flex flex-col gap-gutter-md h-full">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm px-3 py-1 rounded-full bg-primary/10 text-primary tabular-nums">Langkah 03</span>
+                <span class="material-symbols-outlined text-title-lg text-earth-brown" aria-hidden="true">forum</span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface">Partnership Discussion</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">Kedua pihak mendiskusikan skema distribusi, harga, dan ketentuan kerja sama.</p>
+            </article>
+            <article class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant flex flex-col gap-gutter-md h-full">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm px-3 py-1 rounded-full bg-secondary text-on-secondary tabular-nums">Langkah 04</span>
+                <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">handshake</span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface">Partnership Agreement</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">Kerja sama dimulai setelah kedua pihak menyepakati ketentuannya.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- H. Testimoni (disembunyikan sampai ada testimoni asli) -->
+      <section id="testimonials" hidden aria-hidden="true" class="py-section bg-surface-container border-t border-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Cerita Mitra SAKARYA</h2>
+          <p class="font-body text-body-md text-on-surface-variant">Testimoni mitra akan ditampilkan di sini setelah kemitraan berjalan.</p>
+        </div>
+      </section>
+
+      <!-- I. CTA -->
+      <section class="py-section bg-surface-container border-t border-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl">
+          <div class="rounded-lg bg-secondary p-gutter-xl lg:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span class="font-label text-label-sm uppercase text-on-secondary">Peluang Kemitraan</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-secondary text-balance">Punya Produk Makanan? Mari Kembangkan Pasarnya Bersama.</h2>
+              <p class="font-body text-body-lg text-on-secondary text-pretty">SAKARYA terbuka untuk berdiskusi dengan produsen makanan dan pelaku usaha kuliner yang ingin mengembangkan peluang distribusi produknya.</p>
+            </div>
+            <div class="flex flex-col items-start lg:items-end gap-gutter-sm shrink-0">
+              <a href="#inquiry-form" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-4 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span>Mulai Kemitraan</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <span class="font-label text-label-sm text-on-secondary">Hubungi tim SAKARYA untuk mendiskusikan peluang kerja sama.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- J. Form Pengajuan -->
+      <section id="inquiry-form" class="py-section lg:py-section-lg bg-surface border-t border-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm uppercase text-primary">Formulir Pengajuan</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance">Perkenalkan Produk Anda kepada Tim SAKARYA.</h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty">Isi informasi singkat mengenai usaha dan produk Anda. Tim kami akan meninjau pengajuan dan menghubungi Anda untuk diskusi lebih lanjut.</p>
+            <div class="p-gutter-lg rounded-md bg-surface-container border border-outline-variant flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">info</span>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">Pengajuan ini tidak mengikat. Kami menyambut diskusi awal untuk memahami produk, kapasitas produksi, dan kecocokan skema distribusi.</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-surface-container rounded-lg border border-outline-variant p-gutter-xl">
+            <form id="partnership-form" novalidate class="flex flex-col gap-gutter-lg">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="business-name" class="font-label text-label-lg text-on-surface">Nama usaha / produsen *</label>
+                  <input id="business-name" name="businessName" type="text" required placeholder="Contoh: Dapur Cemilan Nusantara" class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="contact-name" class="font-label text-label-lg text-on-surface">Nama kontak *</label>
+                  <input id="contact-name" name="contactName" type="text" required placeholder="Nama penanggung jawab" class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="whatsapp" class="font-label text-label-lg text-on-surface">Nomor WhatsApp *</label>
+                  <input id="whatsapp" name="whatsapp" type="tel" required placeholder="08xx-xxxx-xxxx" class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="email" class="font-label text-label-lg text-on-surface">Email *</label>
+                  <input id="email" name="email" type="email" required placeholder="nama@usahaanda.com" class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="product-type" class="font-label text-label-lg text-on-surface">Jenis produk *</label>
+                  <select id="product-type" name="productType" required class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                    <option value="">Pilih kategori produk</option>
+                    <option value="traditional-snacks">Traditional Indonesian Snacks</option>
+                    <option value="packaged-snacks">Packaged Snacks</option>
+                    <option value="frozen-food">Frozen Food</option>
+                    <option value="bakery">Bakery Products</option>
+                    <option value="packaged-beverages">Packaged Beverages</option>
+                    <option value="other">Other Food Products</option>
+                  </select>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="location" class="font-label text-label-lg text-on-surface">Lokasi usaha *</label>
+                  <input id="location" name="location" type="text" required placeholder="Kota / Kabupaten" class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="product-desc" class="font-label text-label-lg text-on-surface">Deskripsi singkat produk *</label>
+                <textarea id="product-desc" name="productDesc" rows="3" required placeholder="Ceritakan varian produk, kemasan, dan daya tahan produk Anda..." class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary"></textarea>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="catalog-link" class="font-label text-label-lg text-on-surface">Link katalog atau foto produk (opsional)</label>
+                <input id="catalog-link" name="catalogLink" type="url" placeholder="https://drive.google.com/..." class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+              </div>
+
+              <div id="form-error" hidden role="alert" class="p-gutter-md rounded-md bg-error text-on-error font-label text-label-lg flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">error</span>
+                <span>Mohon lengkapi seluruh kolom wajib bertanda (*) dengan format yang valid.</span>
+              </div>
+
+              <div id="form-success" hidden role="status" class="p-gutter-md rounded-md bg-primary text-on-primary font-label text-label-lg flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">check_circle</span>
+                <span>Terima kasih! Data pengajuan kemitraan Anda telah tercatat dan siap diteruskan ke tim SAKARYA.</span>
+              </div>
+
+              <div class="pt-gutter-xs">
+                <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-4 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                  <span>Kirim Pengajuan Kemitraan</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- K. Footer -->
+    <footer id="contact" class="bg-primary text-on-primary py-section">
+      <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <div class="md:col-span-5 flex flex-col items-start gap-gutter-md">
+            <a href="#home" class="inline-flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded-sm">
+              <img src="logo/white_version.png" alt="SAKARYA — Satu Tujuan. Satu Karya." class="h-24 sm:h-32 w-auto object-contain">
+            </a>
+            <p class="font-body text-body-md text-on-primary-container max-w-sm text-pretty">Usaha distribusi kuliner yang menghubungkan produsen makanan lokal dengan peluang pasar melalui kemitraan yang saling mendukung.</p>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-secondary">Navigasi</span>
+            <a href="#home" class="font-body text-body-md text-on-primary-container hover:text-on-primary">Home</a>
+            <a href="#about" class="font-body text-body-md text-on-primary-container hover:text-on-primary">About Us</a>
+            <a href="#partners" class="font-body text-body-md text-on-primary-container hover:text-on-primary">Our Partners</a>
+            <a href="#distribution" class="font-body text-body-md text-on-primary-container hover:text-on-primary">Distribution</a>
+            <a href="#process" class="font-body text-body-md text-on-primary-container hover:text-on-primary">Partnership Process</a>
+          </div>
+
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-secondary">Kontak Kemitraan (Placeholder)</span>
+            <p class="font-body text-body-md text-on-primary-container">WhatsApp: +62 8XX-XXXX-XXXX</p>
+            <p class="font-body text-body-md text-on-primary-container">Email: kemitraan@sakarya.id</p>
+            <p class="font-body text-body-md text-on-primary-container">Instagram: @sakarya.distribusi</p>
+            <p class="font-body text-body-md text-on-primary-container">Alamat: Jl. Contoh Alamat Usaha No. 10, Kota, Indonesia</p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-on-primary/15 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+          <p class="font-label text-label-lg text-on-primary">SAKARYA — Satu Tujuan. Satu Karya.</p>
+          <p class="font-label text-label-sm text-on-primary-container">© 2026 SAKARYA. Seluruh hak cipta dilindungi.</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
